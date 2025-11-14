@@ -1,0 +1,95 @@
+/* تنسيقات عامة للصفحة */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    direction: rtl; /* لضمان دعم اللغة العربية */
+    text-align: right;
+}
+
+/* تنسيق حاوية النموذج */
+.form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-container h2 {
+    color: #007bff; /* لون مميز للعنوان */
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.form-container p {
+    color: #666;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* تنسيق مجموعات الحقول */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* تنسيق حقول الإدخال والاختيار */
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* لضمان أن العرض يشمل الحشو والحدود */
+    font-size: 16px;
+}
+
+.form-group textarea {
+    resize: vertical; /* السماح بتغيير ارتفاع حقل النص */
+}
+
+/* تنسيق زر الإرسال */
+.submit-btn {
+    background-color: #28a745; /* لون أخضر جذاب للإرسال */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #218838;
+}
+
+/* تنسيق رسالة التأكيد */
+#message {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}

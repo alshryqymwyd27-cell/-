@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنجاز: اسألنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>✨ اطرح سؤالك على مجتمع إنجاز</h2>
+        <p>اكتب سؤالك بوضوح، وسيتولى الطلاب والمشرفون الإجابة عليه قريباً.</p>
+
+        <form id="questionForm">
+            <div class="form-group">
+                <label for="studentName">الاسم (اختياري):</label>
+                <input type="text" id="studentName" name="studentName" placeholder="مثال: أحمد">
+            </div>
+
+            <div class="form-group">
+                <label for="subject">اختر المادة:</label>
+                <select id="subject" name="subject" required>
+                    <option value="" disabled selected>-- اختر المادة --</option>
+                    <option value="math">الرياضيات</option>
+                    <option value="science">العلوم</option>
+                    <option value="arabic">اللغة العربية</option>
+                    <option value="english">اللغة الإنجليزية</option>
+                    <option value="other">أخرى</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="questionText">نص السؤال (مطلوب):</label>
+                <textarea id="questionText" name="questionText" rows="6" placeholder="اكتب سؤالك بوضوح هنا..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">إرسال السؤال</button>
+        </form>
+
+        <div id="message" class="hidden"></div>
+    </div>
+<script>
+    document.getElementById('questionForm').addEventListener('submit', function(event) {
+        event.preventDefault(); // منع الإرسال الافتراضي
+
+        // محاكاة إرسال البيانات (هنا يتم استخدام كود خادم حقيقي)
+        console.log("تم تجميع البيانات وإرسالها...");
+
+        // عرض رسالة التأكيد
+        const messageDiv = document.getElementById('message');
+        const studentName = document.getElementById('studentName').value || 'عزيزي الطالب';
+
+        messageDiv.innerHTML = `شكراً لك يا ${studentName}! تم استلام سؤالك وسيعرض قريباً على صفحة الأسئلة بعد المراجعة.`;
+        messageDiv.classList.remove('hidden');
+
+        // إخفاء النموذج بعد الإرسال
+        document.getElementById('questionForm').style.display = 'none';
+
+        // محاكاة إعادة تحميل الصفحة بعد 5 ثوانٍ أو توجيه المستخدم
+        setTimeout(() => {
+             // يمكن هنا إضافة توجيه لصفحة الأسئلة
+             // window.location.href = 'questions.html'; 
+        }, 5000);
+    });
+</script>
+</body>
+</html>
